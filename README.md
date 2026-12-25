@@ -21,16 +21,10 @@ I work with AI coding agents every day, which means more ideas get built, and bu
 ## Things I've made
 
 <p align="center">
-  <a href="https://github.com/AnonySharma/BulbControl"><img src="assets/poster-glow.svg" alt="Glow: control Philips WiZ smart bulbs from your phone over the local network. React Native and TypeScript." width="49%" /></a>
+  <a href="https://github.com/AnonySharma/BulbControl/releases/latest"><img src="assets/poster-glow.svg" alt="Glow: control Philips WiZ smart bulbs from your phone over the local network. Open source, with a downloadable APK." width="49%" /></a>
   <a href="https://anonysharma.github.io/WhatTheFret/"><img src="assets/poster-whatthefret.svg" alt="WhatTheFret: music theory made visual, with triads mapped onto the guitar neck. A live web app in React and TypeScript." width="49%" /></a>
-</p>
-
-<p align="center">
   <a href="https://anonysharma.github.io/Virasat/"><img src="assets/poster-virasat.svg" alt="Virasat: a family heritage platform for stories, photos and lineage. JavaScript web app." width="49%" /></a>
-  <img src="assets/poster-tally.svg" alt="Tally: an Android app that catches every UPI payment from your notifications and asks you to tag it. Everything stays on the phone, with no internet permission. Private project." width="49%" />
-</p>
-
-<p align="center">
+  <a href="https://github.com/AnonySharma/Tally"><img src="assets/poster-tally.svg" alt="Tally: an Android app that catches every UPI payment from your notifications and asks you to tag it. Everything stays on the phone, with no internet permission. Open source, with a downloadable APK." width="49%" /></a>
   <a href="https://anonysharma.github.io/"><img src="assets/poster-portfolio.svg" alt="Portfolio: an interactive terminal, a 3D starfield and 38 hidden achievements. React, Three.js and Tailwind." width="49%" /></a>
 </p>
 

@@ -459,9 +459,9 @@ def poster(title, desc, tech, cta, tint, art, arrow=True):
     return "".join(out)
 
 wr("hero.svg", hero3())
-wr("poster-glow.svg", poster("Glow","Control Philips WiZ bulbs from your phone, straight over your local network.","React Native · TypeScript","View project","#2a1b36",art_bulb(ACC)))
+wr("poster-glow.svg", poster("Glow","Control Philips WiZ bulbs from your phone, straight over your local network.","Android · React Native · Kotlin","Get the APK","#2a1b36",art_bulb(ACC)))
 wr("poster-whatthefret.svg", poster("WhatTheFret","Music theory, finally visual. Triads mapped onto the guitar neck so it clicks.","React · TypeScript · Web Audio","Try the live app","#2b1e1c",art_fretboard(ACC)))
-wr("poster-tally.svg", poster("Tally","Every UPI payment, tagged. All on your phone, with no internet permission.","Android · Kotlin · Expo","Private project","#2b1e1c",art_receipt(ACC),arrow=False))
+wr("poster-tally.svg", poster("Tally","Every UPI payment, tagged. All on your phone, with no internet permission.","Android · Kotlin · Expo","Get the APK","#2b1e1c",art_receipt(ACC)))
 wr("poster-virasat.svg", poster("Virasat","A family heritage platform for keeping stories, photos and lineage alive.","JavaScript · Web","Try the live demo","#2b1e1c",art_tree(ACC)))
 wr("poster-portfolio.svg", poster("Portfolio","An interactive terminal, a 3D starfield and 38 hidden achievements. Poke around.","React · Three.js · Tailwind","Visit the site","#2a1b36",art_window(ACC)))
 # ================= v3 visual sections =================
