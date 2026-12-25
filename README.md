@@ -1,45 +1,120 @@
-<img src="https://user-images.githubusercontent.com/56964985/114535431-acd5e780-9c6d-11eb-82d4-22839704ac9f.png" alt="BG" />
-<h3 align="center">A passionate developer and an engineering student from India.</h3>  
-<p align="right"> <img src="https://komarev.com/ghpvc/?username=anonysharma" alt="anonysharma" /> </p>  
 
- ## Tech Stack
+<img src="assets/hero3.svg" alt="Ankit Kumar Sharma: I build things people actually use. Salesforce engineer by day. By night, I build the app I couldn't find." width="100%" />
 
-<p align="center"><a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>  <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>  <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a></p>  
- 
- <!--[![GitHub][2.1]][2]-->
-## GitHub Stats
+<img src="assets/id3.svg" alt="Ankit Kumar Sharma · Member of Technical Staff at Salesforce · IIT (BHU) Varanasi" width="100%" />
 
-<p align="center">
-<a href="https://github.com/AnonySharma/AnonySharma">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnonySharma&hide=java,makefile&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a>
-<a href="https://github.com/AnonySharma/AnonySharma">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=AnonySharma&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="AnonySharma's GitHub Stats" />
-</a>
-<a href="https://github.com/AnonySharma/AnonySharma">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=anonysharma&layout=compact&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="AnonySharma's Wakatime Stats" />
-</a>
-</p>
+<table>
+  <tr>
+    <td width="50%"><a href="https://anonysharma.github.io/"><img src="assets/link-portfolio.svg" alt="Portfolio: anonysharma.github.io" width="100%" /></a></td>
+    <td width="50%"><a href="https://linkedin.com/in/cgankitsharma"><img src="assets/link-linkedin.svg" alt="LinkedIn: in/cgankitsharma" width="100%" /></a></td>
+  </tr>
+</table>
 
-## Social Profiles
+## A bit about me
 
-<p align="center">  
-<a href="https://linkedin.com/in/cgankitsharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="cgankitsharma" height="30" width="30" /></a>  
-<a href="https://stackoverflow.com/users/13181089" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://instagram.com/_ankitt._.sharma_" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="_ankitt._.sharma_" height="30" width="30" /></a>  
-<a href="https://www.codechef.com/users/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://www.hackerrank.com/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/hackerrank.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://www.codeforces.com/profile/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codeforces.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://www.leetcode.com/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/leetcode.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://www.hackerearth.com/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/hackerearth.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://www.geeksforgeeks.com/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/geeksforgeeks.svg" alt="anonysharma" height="30" width="30" /></a>  
-<a href="https://www.topcoder.com/anonysharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/topcoder.svg" alt="anonysharma" height="30" width="30" /></a>  
-</p>
+I'm a Member of Technical Staff at Salesforce, working on scale and AI agents with Agentforce. Off the clock I turn "wouldn't it be nice if..." into working apps: one that controls the lights in my room, one that finally explains the guitar neck, one that keeps a family's stories safe.
 
-<!--Links-->
+I work with AI coding agents every day, which means more ideas get built, and built properly.
 
-[1]: https://www.linkedin.com/in/cgankitsharma/
-[1.1]: https://i.ibb.co/xDRB88L/linkedin-3-16.png (LinkedIn icon)
+<img src="assets/now3.svg" alt="Right now: shipping Glow, polishing WhatTheFret, growing Virasat, and exploring agent workflows." width="100%" />
 
-[2]: https://www.github.com/AnonySharma/
-[2.1]: https://i.ibb.co/s9SRc8x/github-16.png (GitHub icon)
+## Things I've made
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/AnonySharma/BulbControl"><img src="assets/poster-glow.svg" alt="Glow: control Philips WiZ smart bulbs from your phone over the local network. React Native and TypeScript." width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/AnonySharma/WhatTheFret"><img src="assets/poster-whatthefret.svg" alt="WhatTheFret: music theory made visual, with triads mapped onto the guitar neck. TypeScript web app." width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://anonysharma.github.io/Virasat/"><img src="assets/poster-virasat.svg" alt="Virasat: a family heritage platform for stories, photos and lineage. JavaScript web app." width="100%" /></a></td>
+    <td width="50%"><a href="https://anonysharma.github.io/"><img src="assets/poster-portfolio.svg" alt="Portfolio: an interactive terminal, a 3D starfield and 38 hidden achievements. React, Three.js and Tailwind." width="100%" /></a></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+| Project | What it does |
+| :-- | :-- |
+| [**TrashMap**](https://github.com/AnonySharma/TrashMap) | Residents report trash near them; cities get a heat-map showing where to clean first |
+| [**Health++**](https://github.com/AnonySharma/Django-HealthPlusPlus) | Diet and calorie tracking |
+| [**ezyManage**](https://github.com/AnonySharma/SpringBoot-ezyManage) | Manage multiple shops and customers from one place |
+| [**Stock Price Prediction**](https://github.com/AnonySharma/LSTM-Django-StockPricePrediction) | LSTM-based price forecasts in a web app |
+| [**Mr. Stalker**](https://github.com/AnonySharma/Chrome-MrStalker) | Chrome extension for saving Codeforces handle nicknames |
+| [**CP-Buddy**](https://github.com/AnonySharma/CP-Buddy) | Tools for use during competitive programming contests |
+
+</details>
+
+## Where I've worked
+
+<img src="assets/timeline3.svg" alt="Career timeline: Member of Technical Staff and Associate Member of Technical Staff at Salesforce, Full Stack Developer at Scapia, Salesforce summer developer, Full-stack Developer at Sogage Software, Technical Content Curator at HackerRank, B.Tech CSE at IIT (BHU) Varanasi." width="100%" />
+
+<details>
+<summary><b>Timeline as text</b></summary>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="20%" valign="top"><sub>2025 – now</sub></td>
+    <td valign="top"><b>Member of Technical Staff</b> · Salesforce<ul><li>Own scale and AI-agent work across Manufacturing Cloud.</li><li>Built a RAG-grounded Guided AI Case Assistant on Agentforce.</li><li>Re-architected a 2,000-row-capped data grid to cursor pagination, taking large saves from minutes to under two.</li></ul></td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top"><sub>2023 – 2025</sub></td>
+    <td valign="top"><b>Associate Member of Technical Staff</b> · Salesforce<ul><li>Shipped Manufacturing Cloud features, including Sales Agreements and rebate management.</li><li>Built a production Agentforce agent that explains complex rebate structures to program managers.</li></ul></td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top"><sub>2022 – 2023</sub></td>
+    <td valign="top"><b>Full Stack Developer</b> · Scapia<ul><li>Worked on the travel-now-pay-later vertical with Spring Boot and Flutter.</li></ul></td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top"><sub>Summer 2022</sub></td>
+    <td valign="top"><b>Software Developer (Intern)</b> · Salesforce<ul><li>Designed an Energy &amp; Utilities Cloud platform from scratch, from data model to APIs to frontend.</li></ul></td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top"><sub>2021 – 2022</sub></td>
+    <td valign="top"><b>Full-stack Developer</b> · Sogage Software<ul><li>Integrated the Facebook and Instagram APIs and cut page-load time from 2.5s to 300ms.</li></ul></td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top"><sub>2021 – 2022</sub></td>
+    <td valign="top"><b>Technical Content Curator</b> · HackerRank<ul><li>Wrote coding questions that went on to be used in interviews at companies like Amazon.</li></ul></td>
+  </tr>
+  <tr>
+    <td width="20%" valign="top"><sub>2019 – 2023</sub></td>
+    <td valign="top"><b>B.Tech, Computer Science &amp; Engineering</b> · IIT (BHU) Varanasi<ul><li>Core member of the Club of Programmers: mentored 50 freshers in competitive programming and taught DSA on the COPS YouTube channel.</li><li>ICPC 2021 regionalist.</li></ul></td>
+  </tr>
+</table>
+
+</details>
+
+## What I work with
+
+<img src="assets/stack4.svg" alt="What I work with, from interface to workflow. Languages: TypeScript, JavaScript, Java, Python, C++, C, Dart, Bash. Frontend and mobile: React, React Native, Flutter, Tailwind CSS, Android, Vite, PWA. Backend and data: Spring Boot, Django, Node / Express, GraphQL, PostgreSQL, MySQL, Firebase, Supabase. AI and agents: Agentforce, RAG, LLM agents, Claude Code, agent workflows, TensorFlow, Keras, LSTM, NLP. Platform and tools: Salesforce, AWS, Git, Linux, Heroku, Postman. Happiest when building the thing you didn't know you needed, until you tried it. Visually clean apps, with nothing in the way." width="100%" />
+
+<details>
+<summary><b>Tools as text</b></summary>
+
+<br/>
+
+**Languages** &nbsp; TypeScript, JavaScript, Java, Python, C++, C, Dart, Bash<br/>
+**Frontend &amp; mobile** &nbsp; React, React Native, Flutter, Tailwind CSS, Android, Vite, PWA<br/>
+**Backend &amp; data** &nbsp; Spring Boot, Django, Node / Express, GraphQL, PostgreSQL, MySQL, Firebase, Supabase<br/>
+**AI &amp; agents** &nbsp; Agentforce, RAG, LLM agents, Claude Code, agent workflows, TensorFlow, Keras, LSTM, NLP<br/>
+**Platform &amp; tools** &nbsp; Salesforce, AWS, Git, Linux, Heroku, Postman
+
+Happiest when building the thing you didn't know you needed, until you tried it. Visually clean apps, with nothing in the way.
+
+</details>
+
+---
+
+<div align="center">
+
+### Got an interesting problem? I'd like to hear about it.
+
+<a href="https://anonysharma.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/cgankitsharma"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://instagram.com/_ankitt._.sharma_"><b>Instagram</b></a> &nbsp;·&nbsp; <a href="https://www.leetcode.com/anonysharma"><b>LeetCode</b></a><br/>
+<a href="https://www.codeforces.com/profile/anonysharma"><b>Codeforces</b></a> &nbsp;·&nbsp; <a href="https://www.codechef.com/users/anonysharma"><b>CodeChef</b></a> &nbsp;·&nbsp; <a href="https://www.hackerrank.com/anonysharma"><b>HackerRank</b></a> &nbsp;·&nbsp; <a href="https://www.geeksforgeeks.com/anonysharma"><b>GeeksforGeeks</b></a> &nbsp;·&nbsp; <a href="https://stackoverflow.com/users/13181089"><b>Stack Overflow</b></a>
+
+</div>

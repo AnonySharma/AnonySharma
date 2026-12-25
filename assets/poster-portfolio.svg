@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="290" viewBox="0 0 580 290" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><defs><clipPath id="r"><rect width="580" height="290" rx="22"/></clipPath></defs><g clip-path="url(#r)"><rect width="580" height="290" fill="#2a1b36"/><rect x="0.5" y="0.5" width="579" height="289" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.08"/><g transform="translate(-137,6) scale(1.25)"><g>
+  <rect x="385" y="48" width="170" height="112" rx="12" fill="#0f0813" stroke="#ffffff" stroke-opacity="0.2"/>
+  <path d="M385 60a12 12 0 0 1 12-12h146a12 12 0 0 1 12 12v12H385z" fill="#ffffff" fill-opacity="0.07"/>
+  <circle cx="400" cy="60" r="3.5" fill="#8b949e"/><circle cx="412" cy="60" r="3.5" fill="#c9d1d9"/><circle cx="424" cy="60" r="3.5" fill="#6e7681"/>
+  <path d="M398 90l8 6-8 6" fill="none" stroke="#f59e42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="414" y="93" width="70" height="6" rx="3" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="398" y="114" width="110" height="5" rx="2.5" fill="#f59e42" fill-opacity="0.6"/>
+  <rect x="398" y="127" width="80" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="398" y="140" width="96" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="490" y="89" width="9" height="15" rx="2" fill="#f59e42"></rect>
+</g></g><text x="36" y="78" font-size="32" font-weight="800" fill="#ffffff" letter-spacing="-0.6">Portfolio</text><text x="36" y="118" font-size="17" fill="#d8cde4">An interactive terminal, a 3D</text><text x="36" y="144" font-size="17" fill="#d8cde4">starfield and 38 hidden</text><text x="36" y="170" font-size="17" fill="#d8cde4">achievements. Poke around.</text><text x="36" y="236" font-size="14" fill="#9d8fad">React · Three.js · Tailwind</text><text x="36" y="262" font-size="15" font-weight="700" fill="#f59e42">Visit the site →</text></g></svg>
