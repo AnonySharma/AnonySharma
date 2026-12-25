@@ -20,16 +20,19 @@ I work with AI coding agents every day, which means more ideas get built, and bu
 
 ## Things I've made
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/AnonySharma/BulbControl"><img src="assets/poster-glow.svg" alt="Glow: control Philips WiZ smart bulbs from your phone over the local network. React Native and TypeScript." width="100%" /></a></td>
-    <td width="50%"><a href="https://anonysharma.github.io/WhatTheFret/"><img src="assets/poster-whatthefret.svg" alt="WhatTheFret: music theory made visual, with triads mapped onto the guitar neck. A live web app in React and TypeScript." width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://anonysharma.github.io/Virasat/"><img src="assets/poster-virasat.svg" alt="Virasat: a family heritage platform for stories, photos and lineage. JavaScript web app." width="100%" /></a></td>
-    <td width="50%"><a href="https://anonysharma.github.io/"><img src="assets/poster-portfolio.svg" alt="Portfolio: an interactive terminal, a 3D starfield and 38 hidden achievements. React, Three.js and Tailwind." width="100%" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/AnonySharma/BulbControl"><img src="assets/poster-glow.svg" alt="Glow: control Philips WiZ smart bulbs from your phone over the local network. React Native and TypeScript." width="49%" /></a>
+  <a href="https://anonysharma.github.io/WhatTheFret/"><img src="assets/poster-whatthefret.svg" alt="WhatTheFret: music theory made visual, with triads mapped onto the guitar neck. A live web app in React and TypeScript." width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://anonysharma.github.io/Virasat/"><img src="assets/poster-virasat.svg" alt="Virasat: a family heritage platform for stories, photos and lineage. JavaScript web app." width="49%" /></a>
+  <img src="assets/poster-tally.svg" alt="Tally: an Android app that catches every UPI payment from your notifications and asks you to tag it. Everything stays on the phone, with no internet permission. Private project." width="49%" />
+</p>
+
+<p align="center">
+  <a href="https://anonysharma.github.io/"><img src="assets/poster-portfolio.svg" alt="Portfolio: an interactive terminal, a 3D starfield and 38 hidden achievements. React, Three.js and Tailwind." width="49%" /></a>
+</p>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -42,6 +45,7 @@ I work with AI coding agents every day, which means more ideas get built, and bu
 | [**Health++**](https://github.com/AnonySharma/Django-HealthPlusPlus) | Diet and calorie tracking |
 | [**ezyManage**](https://github.com/AnonySharma/SpringBoot-ezyManage) | Manage multiple shops and customers from one place |
 | [**Stock Price Prediction**](https://github.com/AnonySharma/LSTM-Django-StockPricePrediction) | LSTM-based price forecasts in a web app |
+| **Kloset** (private) | A fashion and thrift social app: virtual wardrobe, AI outfit advice, marketplace and chat, built with React Native and Node |
 | [**Mr. Stalker**](https://github.com/AnonySharma/Chrome-MrStalker) | Chrome extension for saving Codeforces handle nicknames |
 | [**CP-Buddy**](https://github.com/AnonySharma/CP-Buddy) | Tools for use during competitive programming contests |
 

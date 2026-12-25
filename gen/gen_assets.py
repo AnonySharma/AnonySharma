@@ -140,9 +140,48 @@ def art_window(a):
   <path d="M398 90l8 6-8 6" fill="none" stroke="{a}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="414" y="93" width="70" height="6" rx="3" fill="#ffffff" fill-opacity="0.7"/>
   <rect x="398" y="114" width="110" height="5" rx="2.5" fill="{a}" fill-opacity="0.6"/>
-  <rect x="398" y="127" width="80" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="398" y="130" width="80" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
   <rect x="398" y="140" width="96" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
   <rect x="490" y="89" width="9" height="15" rx="2" fill="{a}"></rect>
+</g>"""
+
+def art_receipt(a):
+    M = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+    x0, x1 = 392, 548
+    # wallet strips peeking out under the receipt
+    wallet = ""
+    for k,(nm,amt,c0,c1) in enumerate([("HDFC","83,546","#2a5aa8","#1b3c75"),("ICICI","7,065","#a85a1c","#6e3a12"),("SBI","55,925","#2a7f9c","#1b566b"),("AXIS","0","#a3236b","#6b1546")]):
+        y = 152 + k*9
+        wallet += (f'<rect x="{x0+4}" y="{y}" width="{x1-x0-8}" height="26" rx="5" fill="{c0}"/>'
+                   f'<text x="{x0+12}" y="{y+7}" font-family="{M}" font-size="5.6" font-weight="700" fill="#fff" fill-opacity="0.92">{nm}</text>'
+                   f'<text x="{x1-12}" y="{y+7}" font-family="{M}" font-size="5.6" fill="#fff" fill-opacity="0.85" text-anchor="end">\u20b9{amt}</text>')
+    # torn bottom edge
+    n = (x1-x0)//5
+    zig = "".join(f"L{x1-i*5-2.5} 151L{x1-i*5-5} 147" for i in range(n))
+    paper = f"M{x0} 46H{x1}V147{zig}Z"
+    # barcode
+    import random
+    rnd = random.Random(7); bx = x0+10; bars = ""
+    while bx < x1-10:
+        w = rnd.choice([0.8,0.8,1.4,2.2]); bars += f'<rect x="{bx:.1f}" y="130" width="{w}" height="9" fill="#d9d3c2" fill-opacity="0.85"/>'; bx += w + rnd.choice([0.9,1.3,1.8])
+    def leader(y, name, amt):
+        return (f'<text x="{x0+10}" y="{y}" font-family="{M}" font-size="6.4" fill="#e6dfcf">{name}</text>'
+                f'<line x1="{x0+52}" y1="{y-1.5}" x2="{x1-40}" y2="{y-1.5}" stroke="#d9d3c2" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="0.1 3" stroke-linecap="round"/>'
+                f'<text x="{x1-10}" y="{y}" font-family="{M}" font-size="6.4" fill="#e6dfcf" text-anchor="end">\u20b9{amt}</text>')
+    mark = "".join(f'<path d="M{x0+11+k*3.4} 55v9"/>' for k in range(4)) + f'<path d="M{x0+8} 65L{x0+23} 54"/>'
+    return f"""<g>
+  <g>{wallet}</g>
+  <path d="{paper}" fill="#1c1b17" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8"/>
+  <g stroke="{a}" stroke-width="1.3" stroke-linecap="round" fill="none">{mark}</g>
+  <text x="{x0+30}" y="63" font-family="{M}" font-size="8" font-weight="700" fill="#e6dfcf" letter-spacing="2.2">TALLY</text>
+  <text x="{x1-10}" y="63" font-family="{M}" font-size="5.2" fill="#e6dfcf" fill-opacity="0.55" text-anchor="end" letter-spacing="0.6">FRI, 25 DEC</text>
+  <line x1="{x0+10}" y1="72" x2="{x1-10}" y2="72" stroke="#d9d3c2" stroke-opacity="0.3" stroke-width="0.8" stroke-dasharray="0.1 3" stroke-linecap="round"/>
+  {leader(86,"Blue Tokai","240")}
+  {leader(99,"Zepto","612")}
+  <text x="{x0+10}" y="113" font-family="{M}" font-size="7" font-weight="700" fill="#f4eede" letter-spacing="1">TOTAL</text>
+  <text x="{x1-10}" y="113" font-family="{M}" font-size="7" font-weight="700" fill="#f4eede" text-anchor="end">\u20b9852</text>
+  <g transform="rotate(-5 {x0+84} 110)"><rect x="{x0+58}" y="104.5" width="52" height="11" rx="1.6" fill="#1c1b17" stroke="{a}" stroke-width="0.9"/><text x="{x0+84}" y="112.1" font-family="{M}" font-size="4.6" font-weight="700" fill="{a}" text-anchor="middle" letter-spacing="0.8">ALL TAGGED</text></g>
+  {bars}
 </g>"""
 
 def card(emoji, title, desc, chips, accent, cta, art=""):
@@ -210,7 +249,7 @@ def timeline():
        f'<rect width="{W}" height="{H}" rx="24" fill="url(#p)" stroke="#30363d"/>']
     s.append(f'<rect x="268" y="{top-6}" width="3" height="{H-top-26}" rx="1.5" fill="url(#spine)" fill-opacity="0.55"/>')
     for (date,role,org,col,lines),y in zip(E,ys):
-        s.append(f'<text x="240" y="{y+16}" font-size="15" font-weight="600" fill="{MUTED}" text-anchor="end">{escape(date)}</text>')
+        s.append(f'<text x="240" y="{y+7}" font-size="15" font-weight="600" fill="{MUTED}" text-anchor="end">{escape(date)}</text>')
         s.append(f'<circle cx="269.5" cy="{y+11}" r="8" fill="{ACC if date.startswith("Aug 2025") else "#484f58"}"></circle><circle cx="269.5" cy="{y+11}" r="3.5" fill="{BG0}"/>')
         s.append(f'<text x="304" y="{y+17}" font-size="19" font-weight="700" fill="#ffffff">{escape(role)} <tspan font-weight="500" fill="{MUTED}">· {escape(org)}</tspan></text>')
         for i,l in enumerate(lines):
@@ -219,7 +258,7 @@ def timeline():
     return "".join(s)
 
 # Only the images the README references are written; older experiments in this file are skipped.
-USED = {'avatar.svg', 'id.svg', 'hero.svg', 'now.svg', 'poster-virasat.svg', 'link-portfolio.svg', 'link-linkedin.svg', 'poster-whatthefret.svg', 'timeline.svg', 'stack.svg', 'poster-glow.svg', 'poster-portfolio.svg'}
+USED = {'avatar.svg', 'id.svg', 'hero.svg', 'now.svg', 'poster-virasat.svg', 'link-portfolio.svg', 'link-linkedin.svg', 'poster-whatthefret.svg', 'poster-tally.svg', 'timeline.svg', 'stack.svg', 'poster-glow.svg', 'poster-portfolio.svg'}
 
 def wr(name, data):
     if name in USED:
@@ -403,7 +442,7 @@ def hero3():
   {tile(200,232,38,"terminal",-9)}{tile(30,232,38,"wrench",9)}{tile(322,232,36,"trophy",-6)}
 </g></svg>"""
 
-def poster(title, desc, tech, cta, tint, art):
+def poster(title, desc, tech, cta, tint, art, arrow=True):
     w,h = 580,290
     lines = textwrap.wrap(desc, 33)
     assert len(lines) <= 3 and " ".join(lines) == desc, (title, lines)
@@ -415,13 +454,14 @@ def poster(title, desc, tech, cta, tint, art):
          f'<text x="36" y="78" font-size="32" font-weight="800" fill="#ffffff" letter-spacing="-0.6">{escape(title)}</text>']
     for i,l in enumerate(lines): out.append(f'<text x="36" y="{118+i*26}" font-size="17" fill="#d8cde4">{escape(l)}</text>')
     out.append(f'<text x="36" y="236" font-size="14" fill="#9d8fad">{escape(tech)}</text>')
-    out.append(f'<text x="36" y="262" font-size="15" font-weight="700" fill="{ACC}">{escape(cta)} →</text>')
+    out.append(f'<text x="36" y="262" font-size="15" font-weight="700" fill="{ACC}">{escape(cta)}{" →" if arrow else ""}</text>')
     out.append('</g></svg>')
     return "".join(out)
 
 wr("hero.svg", hero3())
 wr("poster-glow.svg", poster("Glow","Control Philips WiZ bulbs from your phone, straight over your local network.","React Native · TypeScript","View project","#2a1b36",art_bulb(ACC)))
 wr("poster-whatthefret.svg", poster("WhatTheFret","Music theory, finally visual. Triads mapped onto the guitar neck so it clicks.","React · TypeScript · Web Audio","Try the live app","#2b1e1c",art_fretboard(ACC)))
+wr("poster-tally.svg", poster("Tally","Every UPI payment, tagged. All on your phone, with no internet permission.","Android · Kotlin · Expo","Private project","#2b1e1c",art_receipt(ACC),arrow=False))
 wr("poster-virasat.svg", poster("Virasat","A family heritage platform for keeping stories, photos and lineage alive.","JavaScript · Web","Try the live demo","#2b1e1c",art_tree(ACC)))
 wr("poster-portfolio.svg", poster("Portfolio","An interactive terminal, a 3D starfield and 38 hidden achievements. Poke around.","React · Three.js · Tailwind","Visit the site","#2a1b36",art_window(ACC)))
 # ================= v3 visual sections =================
