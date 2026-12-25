@@ -1,7 +1,7 @@
 
-<img src="assets/hero3.svg" alt="Ankit Kumar Sharma: I build things people actually use. Salesforce engineer by day. By night, I build the app I couldn't find." width="100%" />
+<img src="assets/hero.svg" alt="Ankit Kumar Sharma: I build things people actually use. Salesforce engineer by day. By night, I build the app I couldn't find." width="100%" />
 
-<img src="assets/id3.svg" alt="Ankit Kumar Sharma · Member of Technical Staff at Salesforce · IIT (BHU) Varanasi" width="100%" />
+<img src="assets/id.svg" alt="Ankit Kumar Sharma · Member of Technical Staff at Salesforce · IIT (BHU) Varanasi" width="100%" />
 
 <table>
   <tr>
@@ -16,14 +16,14 @@ I'm a Member of Technical Staff at Salesforce, working on scale and AI agents wi
 
 I work with AI coding agents every day, which means more ideas get built, and built properly.
 
-<img src="assets/now3.svg" alt="Right now: shipping Glow, polishing WhatTheFret, growing Virasat, and exploring agent workflows." width="100%" />
+<img src="assets/now.svg" alt="Right now: shipping Glow, polishing WhatTheFret, growing Virasat, and exploring agent workflows." width="100%" />
 
 ## Things I've made
 
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/AnonySharma/BulbControl"><img src="assets/poster-glow.svg" alt="Glow: control Philips WiZ smart bulbs from your phone over the local network. React Native and TypeScript." width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/AnonySharma/WhatTheFret"><img src="assets/poster-whatthefret.svg" alt="WhatTheFret: music theory made visual, with triads mapped onto the guitar neck. TypeScript web app." width="100%" /></a></td>
+    <td width="50%"><a href="https://anonysharma.github.io/WhatTheFret/"><img src="assets/poster-whatthefret.svg" alt="WhatTheFret: music theory made visual, with triads mapped onto the guitar neck. A live web app in React and TypeScript." width="100%" /></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://anonysharma.github.io/Virasat/"><img src="assets/poster-virasat.svg" alt="Virasat: a family heritage platform for stories, photos and lineage. JavaScript web app." width="100%" /></a></td>
@@ -49,7 +49,7 @@ I work with AI coding agents every day, which means more ideas get built, and bu
 
 ## Where I've worked
 
-<img src="assets/timeline3.svg" alt="Career timeline: Member of Technical Staff and Associate Member of Technical Staff at Salesforce, Full Stack Developer at Scapia, Salesforce summer developer, Full-stack Developer at Sogage Software, Technical Content Curator at HackerRank, B.Tech CSE at IIT (BHU) Varanasi." width="100%" />
+<img src="assets/timeline.svg" alt="Career timeline: Member of Technical Staff and Associate Member of Technical Staff at Salesforce, Full Stack Developer at Scapia, Salesforce summer developer, Full-stack Developer at Sogage Software, Technical Content Curator at HackerRank, B.Tech CSE at IIT (BHU) Varanasi." width="100%" />
 
 <details>
 <summary><b>Timeline as text</b></summary>
@@ -91,7 +91,7 @@ I work with AI coding agents every day, which means more ideas get built, and bu
 
 ## What I work with
 
-<img src="assets/stack4.svg" alt="What I work with, from interface to workflow. Languages: TypeScript, JavaScript, Java, Python, C++, C, Dart, Bash. Frontend and mobile: React, React Native, Flutter, Tailwind CSS, Android, Vite, PWA. Backend and data: Spring Boot, Django, Node / Express, GraphQL, PostgreSQL, MySQL, Firebase, Supabase. AI and agents: Agentforce, RAG, LLM agents, Claude Code, agent workflows, TensorFlow, Keras, LSTM, NLP. Platform and tools: Salesforce, AWS, Git, Linux, Heroku, Postman. Happiest when building the thing you didn't know you needed, until you tried it. Visually clean apps, with nothing in the way." width="100%" />
+<img src="assets/stack.svg" alt="What I work with, from interface to workflow. Languages: TypeScript, JavaScript, Java, Python, C++, C, Dart, Bash. Frontend and mobile: React, React Native, Flutter, Tailwind CSS, Android, Vite, PWA. Backend and data: Spring Boot, Django, Node / Express, GraphQL, PostgreSQL, MySQL, Firebase, Supabase. AI and agents: Agentforce, RAG, LLM agents, Claude Code, agent workflows, TensorFlow, Keras, LSTM, NLP. Platform and tools: Salesforce, AWS, Git, Linux, Heroku, Postman. Happiest when building the thing you didn't know you needed, until you tried it. Visually clean apps, with nothing in the way." width="100%" />
 
 <details>
 <summary><b>Tools as text</b></summary>
