@@ -140,7 +140,7 @@ def art_window(a):
   <path d="M398 90l8 6-8 6" fill="none" stroke="{a}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="414" y="93" width="70" height="6" rx="3" fill="#ffffff" fill-opacity="0.7"/>
   <rect x="398" y="114" width="110" height="5" rx="2.5" fill="{a}" fill-opacity="0.6"/>
-  <rect x="398" y="130" width="80" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="398" y="127" width="80" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
   <rect x="398" y="140" width="96" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.25"/>
   <rect x="490" y="89" width="9" height="15" rx="2" fill="{a}"></rect>
 </g>"""
