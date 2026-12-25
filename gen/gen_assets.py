@@ -34,7 +34,7 @@ def icon(name, cx, cy, size, color, sw=1.8):
     return (f'<g transform="translate({cx-size/2},{cy-size/2}) scale({k})" fill="none" stroke="{color}" '
             f'stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</g>')
 
-_AV = os.path.join(HERE, "avatar.png")  # only the retired raster hero used this; the current avatar is pure vector
+_AV = os.path.join(HERE, "..", "assets", "avatar.png")  # reference raster of the avatar; only the retired raster hero embedded it
 AVATAR = "data:image/png;base64," + base64.b64encode(open(_AV,"rb").read()).decode() if os.path.exists(_AV) else ""
 
 def hero():
